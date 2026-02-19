@@ -1,0 +1,8 @@
+
+{
+  "name": "BarberPro Agenda",
+  "description": "A comprehensive barber shop management system with an admin dashboard, barber schedules, and a custom public booking portal for clients.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
